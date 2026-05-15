@@ -1,0 +1,37 @@
+.se {
+    background-image: url(download.jpg);
+    background-repeat: round;
+}
+
+.BithianBotanicalsCarrotOil {
+    color: brown;
+}
+
+.co {
+    color: black;
+}
+
+.BithianBotanicalsCarrotOil {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    background-color: brown;
+}
+
+.be {
+    text-align: center;
+}
+
+.co {
+    text-align: center;
+
+}
+.co{
+    font-size: 30px;
+    font-weight: bolder;
+
+}
+.be{
+    font-weight: bolder;
+    font-size: 30px;
+}
